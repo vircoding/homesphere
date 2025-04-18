@@ -9,7 +9,7 @@ import IconGitHub from './Icon/IconGitHub.vue';
     <div class="min-h-dvh flex flex-col items-center">
       <main class="divider flex flex-col grow w-full py-10">
         <div
-          class="max-w-7xl grow mx-auto px-8 flex flex-col justify-center items-center gap-y-3 md:gap-y-6"
+          class="max-w-2xl grow mx-auto px-8 flex flex-col justify-center items-center gap-y-3 md:gap-y-6"
         >
           <!-- Hero -->
           <section class="text-center">
