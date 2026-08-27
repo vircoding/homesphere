@@ -1,0 +1,7 @@
+{
+  "ap_ssid": "HomeSphere Config",
+  "ap_password": "123456789",
+  "sta_ssid": "",
+  "sta_password": "",
+  "nodes": []
+}
