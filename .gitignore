@@ -1,0 +1,16 @@
+# Node / pnpm
+node_modules/
+.pnpm-store/
+dist/
+.output/
+.nuxt/
+.nitro/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Env
+.env
+.env.local

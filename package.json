@@ -1,0 +1,14 @@
+{
+  "name": "homesphere",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "dev:landing": "pnpm --filter landing dev",
+    "dev:config": "pnpm --filter local-config dev",
+    "build:landing": "pnpm --filter landing build",
+    "build:config": "pnpm --filter local-config build"
+  }
+}
