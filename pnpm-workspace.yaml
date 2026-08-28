@@ -3,3 +3,8 @@ packages:
   - 'packages/*'
 allowBuilds:
   esbuild: true
+  '@tailwindcss/oxide': true
+  '@parcel/watcher': false
+  unrs-resolver: false
+  vue-demi: false
+  better-sqlite3: true

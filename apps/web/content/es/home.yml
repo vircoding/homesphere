@@ -1,0 +1,48 @@
+title: |
+  HomeSphere
+  Automatización residencial distribuida
+description: Arquitectura de nodos ESP32 sobre ESP-NOW para domótica IoT — del diseño de firmware al prototipo funcional.
+hero:
+  headline: Proyecto de titulación · CUJAE 2025
+  signature: Hecho con ♥ por @vircoding
+  links:
+    - label: Ver en GitHub
+      to: https://github.com/vircoding/homesphere # TODO Correct url
+      icon: i-simple-icons-github
+      color: neutral
+      target: _blank
+    - label: Documentación
+      to: /docs
+      trailingIcon: i-lucide-arrow-right
+about:
+  title: Sobre el proyecto
+  description: |
+    HomeSphere nació como proyecto de titulación en Ingeniería en Automática en la CUJAE, a partir de una pregunta simple: ¿qué tan accesible puede ser construir un sistema de domótica propio, sin depender de plataformas cerradas ni hardware costoso? La respuesta se convirtió en una arquitectura completa de nodos inalámbricos sobre ESP32 — diseñada, documentada y probada de principio a fin por una sola persona, con la meta de sentar una base replicable para quien quiera continuar esta línea de trabajo.
+stack:
+  title: Stack tecnológico
+  description: Las piezas principales detrás del firmware y la plataforma de configuración.
+  items:
+    - title: ESP32
+      description: Microcontrolador dual-core con Wi-Fi integrado — el corazón de cada nodo.
+      icon: i-simple-icons-espressif
+      url: https://www.espressif.com/en/products/socs/esp32
+    - title: PlatformIO
+      description: Entorno de desarrollo y gestor de dependencias para el firmware embebido.
+      icon: i-simple-icons-platformio
+      url: https://platformio.org
+    - title: C++
+      description: Lenguaje del firmware, con manejo directo de memoria y periféricos en tiempo real.
+      icon: i-simple-icons-cplusplus
+      url: https://isocpp.org
+    - title: ESP-NOW
+      description: Protocolo inalámbrico de baja latencia entre nodos, sin necesidad de un router.
+      icon: i-lucide-radio-tower
+      url: \#
+    - title: Vue 3
+      description: Framework reactivo detrás de la SPA de configuración local de cada nodo.
+      icon: i-simple-icons-vuedotjs
+      url: https://vuejs.org
+    - title: TypeScript
+      description: Tipado estático en toda la capa de configuración y comunicación con el firmware.
+      icon: i-simple-icons-typescript
+      url: https://www.typescriptlang.org
