@@ -3,7 +3,7 @@ title: |
   Automatización residencial distribuida
 description: Arquitectura de nodos ESP32 sobre ESP-NOW para domótica IoT — del diseño de firmware al prototipo funcional.
 hero:
-  headline: Proyecto de titulación · CUJAE 2025
+  headline: Ing. Luis Miguel Navarro Rodríguez
   signature: Hecho con ♥ por @vircoding
   links:
     - label: Ver en GitHub
@@ -46,3 +46,27 @@ stack:
       description: Tipado estático en toda la capa de configuración y comunicación con el firmware.
       icon: i-simple-icons-typescript
       url: https://www.typescriptlang.org
+author:
+  name: Luis Miguel Navarro Rodríguez
+  nick: @vircoding
+  role: Ing. Control Automático · Desarrollador Web Fullstack
+  location: La Habana, Cuba
+  bio: Ingeniero en Control Automático y desarrollador web fullstack. Centro mi investigación aplicada en la convergencia entre arquitecturas web modernas, la nube y los sistemas embebidos para la creación de ecosistemas de automatización.
+  avatar: 'avatar.jpg'
+  links:
+    - label: Descargar CV
+      to: /cv.pdf
+      icon: i-simple-icons-readdotcv
+      target: _blank
+    - label: GitHub
+      to: https://github.com/vircoding
+      icon: i-simple-icons-github
+      target: _blank
+    - label: Instagram
+      to: https://instagram.com/luismi.coding
+      icon: i-simple-icons-instagram
+      target: _blank
+    - label: Email
+      to: mailto:nluismi80@gmail.com
+      icon: i-lucide-mail
+  

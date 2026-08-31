@@ -4,8 +4,9 @@ import { Shader, Pixelate, Plasma, SineWave } from 'shaders/vue';
 const colorMode = useColorMode();
 const isDark = computed(() => colorMode.value === 'dark');
 
-const colorA = computed(() => (isDark.value ? '#818cf8' : '#4f46e5'));
+const colorA = computed(() => (isDark.value ? '#818cf8' : '#4338ca'));
 const colorB = computed(() => (isDark.value ? '#09090b' : '#fafafa'));
+const contrast = computed(() => (isDark.value ? 1.6 : 2.2));
 </script>
 
 <template>
@@ -29,7 +30,7 @@ const colorB = computed(() => (isDark.value ? '#09090b' : '#fafafa'));
         :balance="57"
         :color-a="colorA"
         :color-b="colorB"
-        :contrast="1.6"
+        :contrast="contrast"
         :density="3.3"
         :intensity="1.8"
         :visible="true"

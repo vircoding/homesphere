@@ -1,0 +1,71 @@
+title: |
+  HomeSphere
+  Distributed home automation
+description: ESP32 node architecture over ESP-NOW for IoT home automation — from firmware design to functional prototype.
+hero:
+  headline: Ing. Luis Miguel Navarro Rodríguez
+  signature: Made with ♥ by @vircoding
+  links:
+    - label: View on GitHub
+      to: https://github.com/vircoding/homesphere # TODO Correct url
+      icon: i-simple-icons-github
+      color: neutral
+      target: _blank
+    - label: Documentation
+      to: /en/docs
+      trailingIcon: i-lucide-arrow-right
+about:
+  title: About this project
+  description: |
+    HomeSphere was born as a thesis project for the Automation Engineering degree at CUJAE, from a simple question: how accessible can it be to build your own home automation system, without relying on closed platforms or expensive hardware? The answer became a complete architecture of wireless nodes over ESP32 — designed, documented, and tested from start to finish by a single person, with the goal of laying a replicable foundation for anyone who wants to continue this line of work.
+stack:
+  title: Tech stack
+  description: The main pieces behind the firmware and the configuration platform.
+  items:
+    - title: ESP32
+      description: Dual-core microcontroller with built-in Wi-Fi — the heart of each node.
+      icon: i-simple-icons-espressif
+      url: https://www.espressif.com/en/products/socs/esp32
+    - title: PlatformIO
+      description: Development environment and dependency manager for embedded firmware.
+      icon: i-simple-icons-platformio
+      url: https://platformio.org
+    - title: C++
+      description: Firmware language, with direct memory and peripheral handling in real time.
+      icon: i-simple-icons-cplusplus
+      url: https://isocpp.org
+    - title: ESP-NOW
+      description: Low-latency wireless protocol between nodes, without needing a router.
+      icon: i-lucide-radio-tower
+      url: \#
+    - title: Vue 3
+      description: Reactive framework behind the local configuration SPA for each node.
+      icon: i-simple-icons-vuedotjs
+      url: https://vuejs.org
+    - title: TypeScript
+      description: Static typing across the entire configuration layer and firmware communication.
+      icon: i-simple-icons-typescript
+      url: https://www.typescriptlang.org
+author:
+  name: Luis Miguel Navarro Rodríguez
+  nick: @vircoding
+  role: Control Engineer · Fullstack Web Developer
+  location: La Habana, Cuba
+  bio: Control Engineer and fullstack web developer. My applied research focuses on the convergence of modern web architectures, the cloud, and embedded systems to create automation ecosystems.
+  avatar: 'avatar.jpg'
+  links:
+    - label: Download CV
+      to: /cv.pdf
+      icon: i-simple-icons-readdotcv
+      target: _blank
+    - label: GitHub
+      to: https://github.com/vircoding
+      icon: i-simple-icons-github
+      target: _blank
+    - label: Instagram
+      to: https://instagram.com/luismi.coding
+      icon: i-simple-icons-instagram
+      target: _blank
+    - label: Email
+      to: mailto:nluismi80@gmail.com
+      icon: i-lucide-mail

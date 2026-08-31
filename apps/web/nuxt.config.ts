@@ -18,13 +18,16 @@ export default defineNuxtConfig({
   },
   routeRules: {
     '/': { prerender: true },
+    '/docs': { redirect: '/docs/introduction' },
+    '/en/docs': { redirect: '/en/docs/introduction' },
   },
   i18n: {
     locales: [
       { code: 'es', name: 'Español', language: 'es-CU' },
-      // { code: 'en', name: 'English', language: 'en-US' } // TODO Uncomment this
+      { code: 'en', name: 'English', language: 'en-US' },
     ],
     defaultLocale: 'es',
     strategy: 'prefix_except_default',
+    detectBrowserLanguage: false,
   },
 });

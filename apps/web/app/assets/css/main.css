@@ -1,6 +1,14 @@
 @import 'tailwindcss';
 @import '@nuxt/ui';
 
+@theme {
+  --container-8xl: 96rem;
+}
+
 @theme static {
   --font-sans: 'Public Sans', sans-serif;
+}
+
+:root {
+  --ui-container: var(--container-8xl);
 }
